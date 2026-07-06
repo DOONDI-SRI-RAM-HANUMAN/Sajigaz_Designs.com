@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Sajigaz Designs — Premium customized gifts, printing & corporate branding in Tamil Nadu. Personalized gifts, bulk orders, and corporate merchandise." />
+<meta name="keywords" content="Sajigaz Designs, customized gifts, printing, corporate branding, personalized gifts, Tamil Nadu, Kottakuppam, mugs, photo frames, bulk orders" />
+<meta property="og:title" content="Sajigaz Designs — Beyond Imagination" />
+<meta property="og:description" content="Premium customized gifts, printing & corporate branding. Beyond Imagination." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.sajigazdesigns.com" />
+<meta name="twitter:card" content="summary_large_image" />
+<title>Sajigaz Designs — Beyond Imagination</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+<style>
+:root{
+  --purple:#7c3aed;
+  --purple-2:#a855f7;
+  --pink:#ec4899;
+  --pink-2:#f472b6;
+  --gold:#f5c76a;
+  --gold-2:#e9b04a;
+  --bg:#0b0714;
+  --bg-2:#120a24;
+  --surface:rgba(255,255,255,0.06);
+  --border:rgba(255,255,255,0.12);
+  --text:#f7f5ff;
+  --muted:#b7b3c9;
+  --grad:linear-gradient(135deg,#a855f7 0%,#ec4899 60%,#f5c76a 100%);
+  --grad-soft:linear-gradient(135deg,rgba(168,85,247,.18),rgba(236,72,153,.14),rgba(245,199,106,.14));
+  --shadow-lg:0 30px 80px -20px rgba(124,58,237,.45), 0 10px 40px -10px rgba(236,72,153,.25);
+  --radius:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Plus Jakarta Sans',system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.6;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{font-family:'Playfair Display',serif;font-weight:700;letter-spacing:-.02em;line-height:1.1}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.container{width:min(1200px,92%);margin:0 auto}
+.gradient-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;background:var(--surface);border:1px solid var(--border);font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);backdrop-filter:blur(20px)}
+.eyebrow i{color:var(--gold)}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;
+  font-weight:600;font-size:15px;cursor:pointer;border:none;transition:all .35s cubic-bezier(.2,.8,.2,1);
+  position:relative;overflow:hidden;
+}
+.btn-primary{background:var(--grad);color:#0b0714;box-shadow:0 15px 40px -10px rgba(236,72,153,.55)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 25px 60px -10px rgba(236,72,153,.7)}
+.btn-ghost{background:var(--surface);border:1px solid var(--border);color:var(--text);backdrop-filter:blur(20px)}
+.btn-ghost:hover{border-color:var(--pink);transform:translateY(-3px)}
+.btn-wa{background:linear-gradient(135deg,#25d366,#128c7e);color:#fff;box-shadow:0 15px 40px -10px rgba(37,211,102,.5)}
+.btn-wa:hover{transform:translateY(-3px);box-shadow:0 25px 60px -10px rgba(37,211,102,.7)}
+
+/* Background orbs */
+.orbs{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(80px);opacity:.55;animation:float 18s ease-in-out infinite}
+.orb.o1{width:520px;height:520px;background:radial-gradient(circle,#a855f7,transparent 60%);top:-160px;left:-140px}
+.orb.o2{width:460px;height:460px;background:radial-gradient(circle,#ec4899,transparent 60%);top:40%;right:-120px;animation-delay:-6s}
+.orb.o3{width:400px;height:400px;background:radial-gradient(circle,#f5c76a,transparent 60%);bottom:-140px;left:30%;animation-delay:-12s;opacity:.35}
+@keyframes float{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(30px,-40px) scale(1.08)}}
+
+/* Loader */
+.loader{position:fixed;inset:0;background:var(--bg);z-index:9999;display:grid;place-items:center;transition:opacity .6s,visibility .6s}
+.loader.hide{opacity:0;visibility:hidden}
+.loader-logo{font-family:'Playfair Display',serif;font-size:34px;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;animation:pulse 1.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.5;transform:scale(.98)}50%{opacity:1;transform:scale(1.02)}}
+
+/* Nav */
+header.nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:18px 0;transition:all .35s}
+header.nav.scrolled{background:rgba(11,7,20,.7);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:12px 0}
+.nav-inner{display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:'Playfair Display',serif;font-size:24px;font-weight:800}
+.logo span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav-links{display:flex;gap:32px;align-items:center}
+.nav-links a{font-size:14px;color:var(--muted);font-weight:500;transition:color .3s;position:relative}
+.nav-links a:hover,.nav-links a.active{color:#fff}
+.nav-links a.active::after{content:'';position:absolute;bottom:-6px;left:0;right:0;height:2px;background:var(--grad);border-radius:2px}
+.nav-cta{padding:10px 20px;font-size:13px}
+.burger{display:none;background:var(--surface);border:1px solid var(--border);width:44px;height:44px;border-radius:12px;color:#fff;font-size:18px;cursor:pointer}
+.mobile-menu{position:fixed;inset:0;background:rgba(11,7,20,.96);backdrop-filter:blur(20px);z-index:99;display:none;flex-direction:column;align-items:center;justify-content:center;gap:28px}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-size:22px;font-family:'Playfair Display',serif}
+@media (max-width:900px){.nav-links,.nav-cta{display:none}.burger{display:grid;place-items:center}}
+
+/* Hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:140px 0 80px;z-index:1}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(40px,6.4vw,84px);margin:22px 0 24px}
+.hero p.lead{color:var(--muted);font-size:clamp(15px,1.6vw,18px);max-width:560px;margin-bottom:14px}
+.sub-chips{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 34px}
+.sub-chips span{padding:8px 16px;border-radius:999px;background:var(--surface);border:1px solid var(--border);font-size:13px;color:var(--muted);backdrop-filter:blur(10px)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px}
+.hero-visual{position:relative;height:520px}
+.glass-card{position:absolute;background:var(--grad-soft);backdrop-filter:blur(24px);border:1px solid var(--border);border-radius:28px;padding:24px;box-shadow:var(--shadow-lg);animation:floatY 6s ease-in-out infinite}
+.gc-1{top:20px;left:0;width:220px;animation-delay:0s}
+.gc-2{top:120px;right:0;width:240px;animation-delay:-2s}
+.gc-3{bottom:20px;left:60px;width:260px;animation-delay:-4s}
+.gc-icon{width:56px;height:56px;border-radius:16px;background:var(--grad);display:grid;place-items:center;font-size:24px;color:#0b0714;margin-bottom:14px;box-shadow:0 10px 30px -5px rgba(236,72,153,.5)}
+.gc-title{font-family:'Playfair Display',serif;font-size:20px;margin-bottom:4px}
+.gc-sub{font-size:13px;color:var(--muted)}
+@keyframes floatY{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-18px) rotate(1deg)}}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-visual{height:420px;order:-1}.hero{padding:120px 0 60px}}
+
+/* Sections */
+section{padding:110px 0;position:relative;z-index:1}
+.section-head{text-align:center;max-width:720px;margin:0 auto 60px}
+.section-head h2{font-size:clamp(32px,4.8vw,60px);margin:18px 0 16px}
+.section-head p{color:var(--muted);font-size:16px}
+
+/* Why choose - icon cards */
+.why-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:20px}
+.why-card{padding:28px 22px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--border);backdrop-filter:blur(14px);text-align:center;transition:all .4s;position:relative;overflow:hidden}
+.why-card::before{content:'';position:absolute;inset:0;background:var(--grad-soft);opacity:0;transition:opacity .4s}
+.why-card:hover{transform:translateY(-8px);border-color:transparent;box-shadow:var(--shadow-lg)}
+.why-card:hover::before{opacity:1}
+.why-card *{position:relative;z-index:1}
+.why-icon{width:60px;height:60px;margin:0 auto 14px;border-radius:18px;background:var(--grad);display:grid;place-items:center;font-size:24px;color:#0b0714}
+.why-card h4{font-size:16px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:600}
+
+/* Services */
+.services-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+.service-card{padding:30px 24px;border-radius:var(--radius);background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02));border:1px solid var(--border);transition:all .4s;position:relative;overflow:hidden;cursor:pointer}
+.service-card::after{content:'';position:absolute;top:-2px;left:-2px;right:-2px;bottom:-2px;border-radius:calc(var(--radius) + 2px);background:var(--grad);opacity:0;z-index:-1;transition:opacity .4s}
+.service-card:hover{transform:translateY(-6px)}
+.service-card:hover::after{opacity:1}
+.svc-icon{width:52px;height:52px;border-radius:14px;background:var(--grad-soft);border:1px solid var(--border);display:grid;place-items:center;color:var(--gold);font-size:20px;margin-bottom:16px;transition:all .4s}
+.service-card:hover .svc-icon{background:var(--grad);color:#0b0714;border-color:transparent}
+.service-card h4{font-size:18px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;margin-bottom:6px}
+.service-card p{font-size:13px;color:var(--muted)}
+
+/* Products */
+.products-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px}
+.product-card{border-radius:var(--radius);overflow:hidden;background:var(--surface);border:1px solid var(--border);transition:all .4s;position:relative}
+.product-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg);border-color:transparent}
+.product-img{aspect-ratio:4/3;background:var(--grad-soft);display:grid;place-items:center;font-size:56px;color:var(--gold);position:relative;overflow:hidden}
+.product-img::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.15),transparent 60%)}
+.product-card:hover .product-img i{transform:scale(1.15) rotate(-6deg)}
+.product-img i{transition:transform .5s}
+.product-body{padding:22px}
+.product-body h4{font-size:18px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;margin-bottom:6px}
+.product-body p{font-size:13px;color:var(--muted);margin-bottom:16px}
+.product-actions{display:flex;gap:8px}
+.p-btn{flex:1;padding:10px 12px;border-radius:12px;font-size:12px;font-weight:600;border:1px solid var(--border);background:transparent;color:#fff;cursor:pointer;transition:all .3s;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.p-btn.wa{background:#25d366;border-color:transparent;color:#fff}
+.p-btn:hover{transform:translateY(-2px)}
+.p-btn:not(.wa):hover{border-color:var(--pink);background:var(--surface)}
+
+/* Bulk */
+.bulk{position:relative;padding:100px 0}
+.bulk-card{background:var(--grad-soft);border:1px solid var(--border);border-radius:32px;padding:70px 50px;backdrop-filter:blur(20px);text-align:center;position:relative;overflow:hidden}
+.bulk-card::before{content:'';position:absolute;top:-100px;left:50%;transform:translateX(-50%);width:400px;height:400px;background:radial-gradient(circle,rgba(236,72,153,.3),transparent 60%);pointer-events:none}
+.bulk-card *{position:relative}
+.bulk-list{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:28px 0 36px}
+.bulk-list span{padding:10px 18px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--border);font-size:14px;backdrop-filter:blur(10px)}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;position:relative}
+.steps::before{content:'';position:absolute;top:38px;left:8%;right:8%;height:2px;background:var(--grad);opacity:.4;z-index:0}
+.step{text-align:center;position:relative;z-index:1}
+.step-num{width:76px;height:76px;margin:0 auto 18px;border-radius:50%;background:var(--bg-2);border:2px solid transparent;background-clip:padding-box;position:relative;display:grid;place-items:center;font-family:'Playfair Display',serif;font-size:28px;font-weight:700}
+.step-num::before{content:'';position:absolute;inset:-2px;border-radius:50%;background:var(--grad);z-index:-1}
+.step h4{font-size:17px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;margin-bottom:6px}
+.step p{font-size:13px;color:var(--muted)}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}.steps::before{display:none}}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.stat{padding:40px 24px;text-align:center;border-radius:var(--radius);background:var(--surface);border:1px solid var(--border);backdrop-filter:blur(14px);transition:all .4s}
+.stat:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.stat-num{font-family:'Playfair Display',serif;font-size:clamp(40px,5vw,64px);font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+.stat-label{color:var(--muted);font-size:14px;margin-top:8px;text-transform:uppercase;letter-spacing:.15em}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* Gallery */
+.filters{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:40px}
+.filter{padding:10px 20px;border-radius:999px;background:var(--surface);border:1px solid var(--border);color:var(--muted);font-size:13px;font-weight:600;cursor:pointer;transition:all .3s}
+.filter.active,.filter:hover{background:var(--grad);color:#0b0714;border-color:transparent}
+.gallery{columns:3;column-gap:20px}
+@media(max-width:900px){.gallery{columns:2}}
+@media(max-width:560px){.gallery{columns:1}}
+.gallery-item{break-inside:avoid;margin-bottom:20px;border-radius:20px;overflow:hidden;position:relative;cursor:pointer;background:var(--grad-soft);border:1px solid var(--border);aspect-ratio:1;display:grid;place-items:center;font-size:60px;color:var(--gold);transition:all .4s}
+.gallery-item:nth-child(3n){aspect-ratio:3/4}
+.gallery-item:nth-child(5n){aspect-ratio:4/3}
+.gallery-item:hover{transform:scale(1.03);box-shadow:var(--shadow-lg)}
+.gallery-item .cat{position:absolute;bottom:14px;left:14px;font-size:11px;padding:6px 12px;border-radius:999px;background:rgba(0,0,0,.5);color:#fff;letter-spacing:.15em;text-transform:uppercase;backdrop-filter:blur(10px)}
+
+/* Testimonials */
+.t-slider{position:relative;overflow:hidden}
+.t-track{display:flex;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.t-card{min-width:100%;padding:0 12px}
+.t-inner{background:var(--surface);border:1px solid var(--border);border-radius:24px;padding:40px;backdrop-filter:blur(14px);max-width:760px;margin:0 auto;text-align:center}
+.stars{color:var(--gold);font-size:18px;margin-bottom:16px;letter-spacing:4px}
+.t-inner p{font-size:18px;color:#e8e5f5;font-style:italic;margin-bottom:24px;line-height:1.7}
+.t-person{display:flex;align-items:center;justify-content:center;gap:14px}
+.t-avatar{width:56px;height:56px;border-radius:50%;background:var(--grad);display:grid;place-items:center;font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:#0b0714}
+.t-name{font-weight:600}
+.t-role{font-size:12px;color:var(--muted)}
+.t-nav{display:flex;justify-content:center;gap:10px;margin-top:30px}
+.t-dot{width:10px;height:10px;border-radius:50%;background:var(--border);border:none;cursor:pointer;transition:all .3s}
+.t-dot.active{background:var(--grad);width:34px;border-radius:5px}
+
+/* FAQ */
+.faq-list{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.faq{background:var(--surface);border:1px solid var(--border);border-radius:18px;overflow:hidden;transition:all .3s}
+.faq.open{border-color:var(--pink);box-shadow:0 20px 40px -20px rgba(236,72,153,.3)}
+.faq-q{padding:22px 26px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;font-weight:600;font-size:16px;gap:16px}
+.faq-q i{transition:transform .3s;color:var(--pink)}
+.faq.open .faq-q i{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 26px;color:var(--muted);font-size:15px}
+.faq.open .faq-a{max-height:200px;padding-bottom:22px}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.contact-card{background:var(--grad-soft);border:1px solid var(--border);border-radius:28px;padding:44px;backdrop-filter:blur(20px)}
+.contact-card h3{font-size:28px;margin-bottom:24px}
+.info-list{display:flex;flex-direction:column;gap:18px;margin-bottom:28px}
+.info-item{display:flex;gap:16px;align-items:flex-start}
+.info-ico{width:46px;height:46px;flex:none;border-radius:14px;background:var(--grad);display:grid;place-items:center;color:#0b0714;font-size:16px}
+.info-item h5{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.15em;margin-bottom:4px}
+.info-item p,.info-item a{font-size:15px;font-weight:500}
+.info-item a:hover{color:var(--pink)}
+.map{border-radius:24px;overflow:hidden;border:1px solid var(--border);min-height:420px;box-shadow:var(--shadow-lg)}
+.map iframe{width:100%;height:100%;min-height:420px;border:0;filter:invert(.9) hue-rotate(180deg) saturate(.7)}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr}}
+
+/* Floating buttons */
+.float-btns{position:fixed;right:20px;bottom:20px;z-index:90;display:flex;flex-direction:column;gap:12px}
+.fbtn{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:22px;box-shadow:0 15px 40px -10px rgba(0,0,0,.5);transition:all .3s;border:none;cursor:pointer;text-decoration:none}
+.fbtn.wa{background:#25d366}
+.fbtn.call{background:var(--grad)}
+.fbtn.top{background:var(--surface);border:1px solid var(--border);backdrop-filter:blur(10px);opacity:0;visibility:hidden;transform:translateY(10px)}
+.fbtn.top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.fbtn:hover{transform:translateY(-4px) scale(1.05)}
+
+/* Footer */
+footer{padding:80px 0 30px;border-top:1px solid var(--border);position:relative;z-index:1;background:rgba(11,7,20,.6)}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;margin-bottom:50px}
+.footer-brand p{color:var(--muted);font-size:14px;margin:14px 0 20px;max-width:340px}
+.socials{display:flex;gap:12px}
+.social{width:42px;height:42px;border-radius:12px;background:var(--surface);border:1px solid var(--border);display:grid;place-items:center;color:var(--muted);transition:all .3s}
+.social:hover{background:var(--grad);color:#0b0714;border-color:transparent;transform:translateY(-3px)}
+.footer h5{font-size:14px;text-transform:uppercase;letter-spacing:.15em;margin-bottom:20px;color:#fff}
+.footer ul{list-style:none;display:flex;flex-direction:column;gap:12px}
+.footer ul a{color:var(--muted);font-size:14px;transition:color .3s}
+.footer ul a:hover{color:var(--pink)}
+.footer-bottom{padding-top:26px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted);flex-wrap:wrap;gap:12px}
+.footer-bottom .credit{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:600}
+@media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;gap:30px}}
+@media(max-width:560px){.footer-grid{grid-template-columns:1fr}}
+
+/* Lightbox */
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:200;display:none;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(20px)}
+.lightbox.open{display:flex}
+.lightbox-content{max-width:600px;width:100%;background:var(--bg-2);border:1px solid var(--border);border-radius:24px;padding:60px 40px;text-align:center;position:relative}
+.lightbox-close{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;background:var(--surface);border:1px solid var(--border);color:#fff;font-size:16px;cursor:pointer}
+.lightbox-content .big-i{font-size:100px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:20px}
+</style>
+</head>
+<body>
+
+<div class="loader" id="loader"><div class="loader-logo">Sajigaz Designs</div></div>
+
+<div class="orbs"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div></div>
+
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#home" class="logo">Sajigaz <span>Designs</span></a>
+    <nav class="nav-links">
+      <a href="#home" class="active">Home</a>
+      <a href="#services">Services</a>
+      <a href="#products">Products</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="https://wa.me/919944466434" class="btn btn-primary nav-cta"><i class="fab fa-whatsapp"></i> Enquire</a>
+    <button class="burger" id="burger" aria-label="Menu"><i class="fas fa-bars"></i></button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home">Home</a>
+  <a href="#services">Services</a>
+  <a href="#products">Products</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+  <a href="https://wa.me/919944466434" class="btn btn-primary"><i class="fab fa-whatsapp"></i> WhatsApp Now</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div data-aos="fade-right">
+      <span class="eyebrow"><i class="fas fa-star"></i> Beyond Imagination</span>
+      <h1>Customized Gifts <span class="gradient-text">That Create Memories</span></h1>
+      <p class="lead">Premium printing, corporate branding & personalized gifts crafted with love in Tamil Nadu — for schools, colleges, corporates & every celebration.</p>
+      <div class="sub-chips">
+        <span>✨ Premium Printing</span>
+        <span>🏢 Corporate Branding</span>
+        <span>🎁 Personalized Gifts</span>
+        <span>📦 Bulk Orders</span>
+      </div>
+      <div class="hero-cta">
+        <a href="https://wa.me/919944466434" class="btn btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp Now</a>
+        <a href="tel:+919944466434" class="btn btn-primary"><i class="fas fa-phone"></i> Call Now</a>
+        <a href="#contact" class="btn btn-ghost"><i class="fas fa-location-dot"></i> View Location</a>
+      </div>
+    </div>
+    <div class="hero-visual" data-aos="fade-left">
+      <div class="glass-card gc-1"><div class="gc-icon"><i class="fas fa-gift"></i></div><div class="gc-title">1000+</div><div class="gc-sub">Happy Customers</div></div>
+      <div class="glass-card gc-2"><div class="gc-icon"><i class="fas fa-mug-hot"></i></div><div class="gc-title">Custom Mugs</div><div class="gc-sub">From ₹99 / piece</div></div>
+      <div class="glass-card gc-3"><div class="gc-icon"><i class="fas fa-award"></i></div><div class="gc-title">Corporate Kits</div><div class="gc-sub">Trusted by 100+ brands</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE -->
+<section id="why">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="eyebrow"><i class="fas fa-heart"></i> Why Us</span>
+      <h2>Why Choose <span class="gradient-text">Sajigaz Designs</span></h2>
+      <p>Ten reasons thousands of individuals, schools and corporates keep coming back.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card" data-aos="fade-up" data-aos-delay="0"><div class="why-icon"><i class="fas fa-gem"></i></div><h4>Premium Quality</h4></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="50"><div class="why-icon"><i class="fas fa-tag"></i></div><h4>Affordable Pricing</h4></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="100"><div class="why-icon"><i class="fas fa-truck-fast"></i></div><h4>Fast Delivery</h4></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="150"><div class="why-icon"><i class="fas fa-boxes-stacked"></i></div><h4>Bulk Orders</h4></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="200"><div class="why-icon"><i class="fas fa-building"></i></div><h4>Corporate Branding</h4></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="250"><div class="why-icon"><i class="fas fa-graduation-cap"></i></div><h4>Schools & Colleges</h4></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="300"><div class="why-icon"><i class="fas fa-briefcase"></i></div><h4>Office Branding</h4></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="350"><div class="why-icon"><i class="fas fa-champagne-glasses"></i></div><h4>Events</h4></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="400"><div class="why-icon"><i class="fas fa-gift"></i></div><h4>Customized Gifts</h4></div>
+      <div class="why-card" data-aos="fade-up" data-aos-delay="450"><div class="why-icon"><i class="fas fa-shield-halved"></i></div><h4>Trusted Service</h4></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="eyebrow"><i class="fas fa-sparkles"></i> Our Services</span>
+      <h2>Everything You Can <span class="gradient-text">Customize</span></h2>
+      <p>From a single mug to full corporate merchandise — we design, print and deliver.</p>
+    </div>
+    <div class="services-grid" id="services-grid"></div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="eyebrow"><i class="fas fa-bag-shopping"></i> Featured Products</span>
+      <h2>Bestsellers <span class="gradient-text">Loved By Everyone</span></h2>
+      <p>Tap WhatsApp on any product for instant quotes and design mockups.</p>
+    </div>
+    <div class="products-grid" id="products-grid"></div>
+  </div>
+</section>
+
+<!-- BULK -->
+<section class="bulk" id="bulk">
+  <div class="container">
+    <div class="bulk-card" data-aos="zoom-in">
+      <span class="eyebrow"><i class="fas fa-boxes-packing"></i> Bulk Orders</span>
+      <h2 style="font-size:clamp(30px,5vw,52px);margin:16px 0 12px">Perfect for <span class="gradient-text">Every Occasion</span></h2>
+      <p style="color:var(--muted);max-width:600px;margin:0 auto">Special pricing, dedicated designer & priority delivery for orders above 25 pieces.</p>
+      <div class="bulk-list">
+        <span>🏫 Schools</span><span>🎓 Colleges</span><span>🏢 Companies</span>
+        <span>💼 Corporate Offices</span><span>🎉 Events</span><span>🎤 Seminars</span>
+        <span>🚀 Product Launches</span><span>🎁 Employee Gifts</span><span>🪔 Festivals</span>
+        <span>💒 Weddings</span><span>🎂 Birthdays</span>
+      </div>
+      <a href="https://wa.me/919944466434?text=Hi%20Sajigaz%2C%20I%27d%20like%20a%20bulk%20order%20quote" class="btn btn-wa"><i class="fab fa-whatsapp"></i> Get Bulk Quote on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="eyebrow"><i class="fas fa-route"></i> How It Works</span>
+      <h2>Five Steps To Your <span class="gradient-text">Perfect Gift</span></h2>
+    </div>
+    <div class="steps">
+      <div class="step" data-aos="fade-up" data-aos-delay="0"><div class="step-num">1</div><h4>Choose Product</h4><p>Pick from our catalogue</p></div>
+      <div class="step" data-aos="fade-up" data-aos-delay="100"><div class="step-num">2</div><h4>Share Design</h4><p>Send your logo or idea</p></div>
+      <div class="step" data-aos="fade-up" data-aos-delay="200"><div class="step-num">3</div><h4>Approve Sample</h4><p>Preview mockup first</p></div>
+      <div class="step" data-aos="fade-up" data-aos-delay="300"><div class="step-num">4</div><h4>Printing Starts</h4><p>Crafted with care</p></div>
+      <div class="step" data-aos="fade-up" data-aos-delay="400"><div class="step-num">5</div><h4>Fast Delivery</h4><p>At your doorstep</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section id="stats" style="padding:60px 0 110px">
+  <div class="container">
+    <div class="stats">
+      <div class="stat" data-aos="fade-up"><div class="stat-num" data-target="1000">0</div><div class="stat-label">Happy Customers</div></div>
+      <div class="stat" data-aos="fade-up" data-aos-delay="100"><div class="stat-num" data-target="500">0</div><div class="stat-label">Bulk Orders</div></div>
+      <div class="stat" data-aos="fade-up" data-aos-delay="200"><div class="stat-num" data-target="100">0</div><div class="stat-label">Corporate Clients</div></div>
+      <div class="stat" data-aos="fade-up" data-aos-delay="300"><div class="stat-num" data-suffix="★">5</div><div class="stat-label">Satisfaction</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="eyebrow"><i class="fas fa-images"></i> Our Work</span>
+      <h2>A Glimpse Of Our <span class="gradient-text">Craft</span></h2>
+      <p>Every piece designed, printed and finished in-house.</p>
+    </div>
+    <div class="filters" data-aos="fade-up">
+      <button class="filter active" data-f="all">All</button>
+      <button class="filter" data-f="corporate">Corporate</button>
+      <button class="filter" data-f="wedding">Wedding</button>
+      <button class="filter" data-f="printing">Printing</button>
+      <button class="filter" data-f="frames">Photo Frames</button>
+      <button class="filter" data-f="mugs">Mugs</button>
+      <button class="filter" data-f="events">Events</button>
+      <button class="filter" data-f="gifts">Gifts</button>
+    </div>
+    <div class="gallery" id="gallery-grid"></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="eyebrow"><i class="fas fa-quote-left"></i> Testimonials</span>
+      <h2>Words From <span class="gradient-text">Our Clients</span></h2>
+    </div>
+    <div class="t-slider" data-aos="fade-up">
+      <div class="t-track" id="t-track">
+        <div class="t-card"><div class="t-inner"><div class="stars">★★★★★</div><p>"Sajigaz Designs delivered our 300 employee welcome kits ahead of schedule. Print quality was outstanding and the team was incredibly patient with revisions."</p><div class="t-person"><div class="t-avatar">P</div><div style="text-align:left"><div class="t-name">Priya Ramanathan</div><div class="t-role">HR Manager, Chennai</div></div></div></div></div>
+        <div class="t-card"><div class="t-inner"><div class="stars">★★★★★</div><p>"Ordered custom mugs and photo frames for my parents' 50th anniversary. Cried the moment I saw them. Absolutely stunning craftsmanship."</p><div class="t-person"><div class="t-avatar">A</div><div style="text-align:left"><div class="t-name">Arun Kumar</div><div class="t-role">Pondicherry</div></div></div></div></div>
+        <div class="t-card"><div class="t-inner"><div class="stars">★★★★★</div><p>"Our college fest branding — banners, ID cards, trophies — all handled seamlessly by Sajigaz. Genuinely the best printing partner in Tamil Nadu."</p><div class="t-person"><div class="t-avatar">S</div><div style="text-align:left"><div class="t-name">Sneha Iyer</div><div class="t-role">College Cultural Sec.</div></div></div></div></div>
+      </div>
+      <div class="t-nav" id="t-nav"></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="eyebrow"><i class="fas fa-circle-question"></i> FAQ</span>
+      <h2>Frequently <span class="gradient-text">Asked</span></h2>
+    </div>
+    <div class="faq-list" id="faq-list"></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="section-head" data-aos="fade-up">
+      <span class="eyebrow"><i class="fas fa-paper-plane"></i> Get In Touch</span>
+      <h2>Let's Create <span class="gradient-text">Something Memorable</span></h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card" data-aos="fade-right">
+        <h3>Reach Us Anytime</h3>
+        <div class="info-list">
+          <div class="info-item"><div class="info-ico"><i class="fas fa-phone"></i></div><div><h5>Phone</h5><a href="tel:+919944466434">+91 99444 66434</a></div></div>
+          <div class="info-item"><div class="info-ico"><i class="fab fa-whatsapp"></i></div><div><h5>WhatsApp</h5><a href="https://wa.me/919944466434">Chat with us instantly</a></div></div>
+          <div class="info-item"><div class="info-ico"><i class="fas fa-envelope"></i></div><div><h5>Email</h5><a href="mailto:sajigazdesigns@gmail.com">sajigazdesigns@gmail.com</a></div></div>
+          <div class="info-item"><div class="info-ico"><i class="fas fa-location-dot"></i></div><div><h5>Address</h5><p>18, Akbar Street, Kottakuppam 605104, Tamil Nadu, India</p></div></div>
+          <div class="info-item"><div class="info-ico"><i class="fas fa-clock"></i></div><div><h5>Business Hours</h5><p>10:00 AM – 9:00 PM · All Days</p></div></div>
+        </div>
+        <a href="https://wa.me/919944466434" class="btn btn-wa" style="width:100%;justify-content:center"><i class="fab fa-whatsapp"></i> Message on WhatsApp</a>
+      </div>
+      <div class="map" data-aos="fade-left">
+        <iframe loading="lazy" src="https://www.google.com/maps?q=Kottakuppam+605104+Tamil+Nadu+India&output=embed" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">Sajigaz <span>Designs</span></div>
+        <p>Premium customized gifts, printing & corporate branding. Beyond Imagination — crafted with love in Tamil Nadu.</p>
+        <div class="socials">
+          <a class="social" href="https://www.instagram.com/sajigazdesigns" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a class="social" href="https://www.facebook.com/share/1H5vRJiuMB/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a class="social" href="https://wa.me/919944466434" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a class="social" href="https://www.google.com/maps?q=Kottakuppam+605104" aria-label="Map"><i class="fas fa-location-dot"></i></a>
+        </div>
+      </div>
+      <div><h5>Quick Links</h5><ul><li><a href="#home">Home</a></li><li><a href="#services">Services</a></li><li><a href="#products">Products</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h5>Services</h5><ul><li><a href="#services">Personalized Gifts</a></li><li><a href="#services">Corporate Branding</a></li><li><a href="#services">Printing</a></li><li><a href="#services">Bulk Orders</a></li><li><a href="#services">Gift Hampers</a></li></ul></div>
+      <div><h5>Contact</h5><ul><li><a href="tel:+919944466434">+91 99444 66434</a></li><li><a href="mailto:sajigazdesigns@gmail.com">sajigazdesigns@gmail.com</a></li><li>Kottakuppam, TN</li><li>10 AM – 9 PM</li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Sajigaz Designs. All rights reserved.</div>
+      <div>Designed by <span class="credit">RAM AI WEB SOLUTIONS</span></div>
+    </div>
+  </div>
+</footer>
+
+<div class="float-btns">
+  <a class="fbtn wa" href="https://wa.me/919944466434" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+  <a class="fbtn call" href="tel:+919944466434" aria-label="Call"><i class="fas fa-phone"></i></a>
+  <button class="fbtn top" id="topBtn" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+</div>
+
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-content">
+    <button class="lightbox-close" id="lb-close"><i class="fas fa-xmark"></i></button>
+    <div class="big-i" id="lb-icon"><i class="fas fa-gift"></i></div>
+    <h3 id="lb-title" style="font-size:26px;margin-bottom:10px">Product</h3>
+    <p id="lb-desc" style="color:var(--muted);margin-bottom:24px">Premium quality customization available.</p>
+    <a href="https://wa.me/919944466434" class="btn btn-wa"><i class="fab fa-whatsapp"></i> Enquire on WhatsApp</a>
+  </div>
+</div>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+// Loader
+window.addEventListener('load',()=>{setTimeout(()=>document.getElementById('loader').classList.add('hide'),400)});
+
+// AOS
+AOS.init({duration:800,once:true,offset:60,easing:'ease-out-cubic'});
+
+// Nav scroll + active link
+const nav=document.getElementById('nav');
+const navLinks=document.querySelectorAll('.nav-links a');
+const sections=[...document.querySelectorAll('section[id]')];
+window.addEventListener('scroll',()=>{
+  nav.classList.toggle('scrolled',scrollY>40);
+  document.getElementById('topBtn').classList.toggle('show',scrollY>500);
+  const y=scrollY+120;
+  let cur='home';
+  sections.forEach(s=>{if(s.offsetTop<=y)cur=s.id});
+  navLinks.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur));
+});
+
+// Burger
+const burger=document.getElementById('burger'),mm=document.getElementById('mobileMenu');
+burger.addEventListener('click',()=>mm.classList.toggle('open'));
+mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mm.classList.remove('open')));
+
+// Top button
+document.getElementById('topBtn').addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+
+// Services data
+const services=[
+  ['gift','Personalized Gifts','Made just for them'],['briefcase','Corporate Gifts','Impress your clients'],
+  ['image','Photo Frames','Freeze the memory'],['mug-hot','Custom Mugs','Sip in style'],
+  ['bottle-water','Insulated Bottles','Cool & branded'],['magnet','Fridge Magnets','Everyday joy'],
+  ['key','Keychains','Pocket-sized love'],['trophy','Awards & Trophies','Celebrate wins'],
+  ['ring','Wedding Gifts','Timeless keepsakes'],['cake-candles','Birthday Gifts','Unforgettable smiles'],
+  ['heart','Anniversary Gifts','Romantic & unique'],['school','School Printing','ID cards & more'],
+  ['graduation-cap','College Printing','Fests & merchandise'],['building','Corporate Branding','Full identity kits'],
+  ['champagne-glasses','Event Printing','Banners & standees'],['shirt','Custom Merchandise','Tees, caps, tote bags'],
+  ['bullhorn','Business Promotion','Flyers & giveaways'],['gifts','Festival Hampers','Diwali & more'],
+  ['user-tie','Employee Welcome Kits','First-day wow'],['hand-holding-heart','Return Gifts','Guests remember'],
+  ['boxes-stacked','Gift Combos','Curated bundles'],['star','Custom Anything','If you can dream it']
+];
+document.getElementById('services-grid').innerHTML=services.map((s,i)=>`
+  <div class="service-card" data-aos="fade-up" data-aos-delay="${(i%4)*50}">
+    <div class="svc-icon"><i class="fas fa-${s[0]}"></i></div>
+    <h4>${s[1]}</h4><p>${s[2]}</p>
+  </div>`).join('');
+
+// Products
+const products=[
+  ['image','Photo Frames','Wooden, acrylic & LED'],['mug-hot','Custom Mugs','Ceramic, magic & sipper'],
+  ['bottle-water','Customized Bottles','Steel & insulated'],['magnet','Fridge Magnets','Photo & shaped'],
+  ['key','Keychains','Metal, acrylic, wood'],['briefcase','Corporate Gift Kits','Executive bundles'],
+  ['gifts','Gift Hampers','Curated luxury'],['ring','Wedding Gifts','Elegant & personal'],
+  ['building','Office Branding','Signage & standees']
+];
+document.getElementById('products-grid').innerHTML=products.map((p,i)=>`
+  <div class="product-card" data-aos="fade-up" data-aos-delay="${(i%3)*80}">
+    <div class="product-img"><i class="fas fa-${p[0]}"></i></div>
+    <div class="product-body">
+      <h4>${p[1]}</h4><p>${p[2]}</p>
+      <div class="product-actions">
+        <button class="p-btn" onclick="openLb('${p[0]}','${p[1]}','${p[2]}')"><i class="fas fa-eye"></i> Quick View</button>
+        <a class="p-btn wa" href="https://wa.me/919944466434?text=Hi%2C%20I%27m%20interested%20in%20${encodeURIComponent(p[1])}"><i class="fab fa-whatsapp"></i> Enquiry</a>
+      </div>
+    </div>
+  </div>`).join('');
+
+// Gallery
+const gal=[
+  ['briefcase','corporate'],['ring','wedding'],['print','printing'],['image','frames'],
+  ['mug-hot','mugs'],['champagne-glasses','events'],['gift','gifts'],['trophy','corporate'],
+  ['cake-candles','events'],['magnet','gifts'],['bottle-water','gifts'],['heart','wedding'],
+  ['key','gifts'],['image','frames'],['mug-hot','mugs']
+];
+const gCats={corporate:'Corporate',wedding:'Wedding',printing:'Printing',frames:'Frame',mugs:'Mug',events:'Event',gifts:'Gift'};
+document.getElementById('gallery-grid').innerHTML=gal.map(g=>`
+  <div class="gallery-item" data-cat="${g[1]}" onclick="openLb('${g[0]}','${gCats[g[1]]}','Premium custom ${gCats[g[1]].toLowerCase()} work')">
+    <i class="fas fa-${g[0]}"></i><span class="cat">${gCats[g[1]]}</span>
+  </div>`).join('');
+
+document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active');
+  const f=b.dataset.f;
+  document.querySelectorAll('.gallery-item').forEach(it=>{
+    it.style.display=(f==='all'||it.dataset.cat===f)?'':'none';
+  });
+}));
+
+// Lightbox
+function openLb(icon,title,desc){
+  document.getElementById('lb-icon').innerHTML=`<i class="fas fa-${icon}"></i>`;
+  document.getElementById('lb-title').textContent=title;
+  document.getElementById('lb-desc').textContent=desc;
+  document.getElementById('lightbox').classList.add('open');
+}
+document.getElementById('lb-close').onclick=()=>document.getElementById('lightbox').classList.remove('open');
+document.getElementById('lightbox').addEventListener('click',e=>{if(e.target.id==='lightbox')e.currentTarget.classList.remove('open')});
+
+// Testimonials
+const track=document.getElementById('t-track'),tCount=track.children.length,tNav=document.getElementById('t-nav');
+let tIdx=0;
+for(let i=0;i<tCount;i++){const d=document.createElement('button');d.className='t-dot'+(i===0?' active':'');d.onclick=()=>go(i);tNav.appendChild(d)}
+function go(i){tIdx=i;track.style.transform=`translateX(-${i*100}%)`;[...tNav.children].forEach((d,x)=>d.classList.toggle('active',x===i))}
+setInterval(()=>go((tIdx+1)%tCount),6000);
+
+// FAQ
+const faqs=[
+  ['Can I order a single piece?','Yes! We happily accept single-piece orders — perfect for gifts, birthdays and anniversaries.'],
+  ['Do you accept bulk orders?','Absolutely. Bulk orders (25+ pieces) come with special pricing, dedicated designer support and priority delivery.'],
+  ['Can I customize my own design?','Of course. Send us your logo, photo or idea on WhatsApp and we\'ll craft a mockup for approval before printing.'],
+  ['How long is delivery?','Standard delivery is 3–7 working days. Rush orders can be delivered in 24–48 hours based on quantity.'],
+  ['Do you deliver across India?','Yes, we deliver pan-India via trusted courier partners with tracking on every order.'],
+  ['How do I place an order?','Simply message us on WhatsApp at +91 99444 66434 — that\'s the fastest way to place any order.']
+];
+document.getElementById('faq-list').innerHTML=faqs.map(f=>`
+  <div class="faq"><div class="faq-q">${f[0]}<i class="fas fa-plus"></i></div><div class="faq-a">${f[1]}</div></div>`).join('');
+document.querySelectorAll('.faq').forEach(f=>f.querySelector('.faq-q').addEventListener('click',()=>{
+  document.querySelectorAll('.faq').forEach(x=>x!==f&&x.classList.remove('open'));
+  f.classList.toggle('open');
+}));
+
+// Animated counters
+const ioc=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      const el=e.target,t=+el.dataset.target,suf=el.dataset.suffix||'+';
+      if(!t){el.textContent=el.textContent+suf;return}
+      let n=0,step=Math.max(1,Math.floor(t/60));
+      const iv=setInterval(()=>{n+=step;if(n>=t){n=t;clearInterval(iv)}el.textContent=n.toLocaleString('en-IN')+suf},22);
+      ioc.unobserve(el);
+    }
+  });
+},{threshold:.4});
+document.querySelectorAll('.stat-num').forEach(el=>ioc.observe(el));
+</script>
+</body>
+</html>
